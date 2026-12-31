@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BoltGuard-MCP v1.0.0 - Bitcoin Tapscript, Miniscript, Lightning &amp; TRUC v3 Security Verifier</title>
+  <style>
+    :root { --bg: #0c0f16; --card: #151b26; --border: #2b3548; --accent: #f7931a; --text: #edf2f7; --muted: #a0aec0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+    header { background: linear-gradient(135deg, #101622 0%, #1b2232 100%); border-bottom: 3px solid var(--accent); padding: 2.4rem 1.5rem; }
+    main { max-width: 960px; margin: 0 auto; padding: 2rem 1.5rem 3rem; }
+    h1 { margin: 0 0 0.5rem; font-size: 2rem; letter-spacing: -0.02em; }
+    .sub { color: #fbd38d; font-size: 1.05rem; margin: 0 0 1rem; font-weight: 600; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.2rem; }
+    .card h2 { margin: 0 0 0.5rem; font-size: 1.08rem; color: var(--accent); }
+    .card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+    .btn { display: inline-block; padding: 0.55rem 1rem; border-radius: 7px; text-decoration: none; font-weight: 600; font-size: 0.9rem; border: 1px solid var(--accent); color: var(--bg); background: var(--accent); }
+    .btn.sec { background: transparent; color: #fbd38d; }
+    code { background: #1e2636; padding: 0.15rem 0.35rem; border-radius: 4px; font-size: 0.88em; color: #fbd38d; }
+    .notice { margin-top: 1.5rem; padding: 1rem 1.2rem; border-left: 3px solid var(--accent); background: #131924; color: var(--muted); font-size: 0.9rem; }
+    footer { text-align: center; padding: 1.5rem; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="max-width: 960px; margin: 0 auto;">
+      <h1>BoltGuard-MCP v1.0.0</h1>
+      <p class="sub">Offline Bitcoin Tapscript (BIP-342), Miniscript (BIP-379), Lightning BOLT #2/#3/#11 &amp; TRUC v3 (BIP-431) Package-Pinning Security Verifier</p>
+      <div class="meta">MIT License | 0 External Runtime Dependencies | 0 Telemetry | Dual-Runtime Bit-Exact (Pure Web-Standard JS ESM + Pure Python 3.10+ Stdlib)</div>
+      <div class="links">
+        <a class="btn" href="/BoltGuard_MCP_Brink_40k_Proposal.pdf">1-Page Proposal PDF</a>
+        <a class="btn sec" href="/health">GET /health</a>
+        <a class="btn sec" href="/.well-known/mcp/server-card.json">MCP Server Card</a>
+        <a class="btn sec" href="https://github.com/duongynhi000006-tech/boltguard-mcp">GitHub Repository</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="grid">
+      <section class="card">
+        <h2>Tapscript &amp; Miniscript (MS-01..10)</h2>
+        <p>Exact BIP-341/342 <code>TapLeaf</code>, <code>TapBranch</code>, and <code>TapTweak</code> tagged hashes plus static verification for <code>OP_SUCCESSx</code> bypasses, disabled <code>OP_CHECKMULTISIG</code>, timelock-unit mixing, 520-byte push limits, sigops weight budgets, and <code>OP_SIZE</code> HTLC guards.</p>
+      </section>
+      <section class="card">
+        <h2>Lightning &amp; TRUC v3 (LN-01..10)</h2>
+        <p>Deterministic BOLT #2/#3 commitment and BIP-431 TRUC v3 package analyzer checking <code>cltv_expiry_delta</code> races, trimmed dust HTLC exposure, <code>to_self_delay</code>, 1P1C topology caps, Rule-3 pinning exposure, 483-HTLC standardness limits, and v29 ephemeral dust policy.</p>
+      </section>
+      <section class="card">
+        <h2>BOLT #11 &amp; Static CI (BLT-01..14)</h2>
+        <p>Zero-dependency GF(32) Bech32 BOLT #11 invoice decoder alongside 14 polyglot comment-stripped static rules with OASIS SARIF 2.1.0 output for Bitcoin Core and Lightning node repositories.</p>
+      </section>
+    </div>
+    <section class="card">
+      <h2>Stateless MCP Endpoint (POST /mcp)</h2>
+      <p>JSON-RPC 2.0 endpoint exposing 5 deterministic tools: <code>boltguard_audit_protocol_code</code>, <code>boltguard_verify_tapscript_miniscript</code>, <code>boltguard_verify_lightning_truc</code>, <code>boltguard_decode_bolt11</code>, and <code>boltguard_list_rules</code> (64 KiB body cap, zero persistence).</p>
+    </section>
+    <div class="notice">
+      <strong>Provenance Notice:</strong> All built-in Tapscript, Lightning TRUC v3, BOLT #11, and protocol source fixtures in v1.0.0 are explicitly labeled synthetic calibration fixtures (<code>synthetic_calibration_fixture: true</code>) designed for offline deterministic verification -- not live Bitcoin mainnet broadcasts or third-party audits.
+    </div>
+  </main>
+  <footer>
+    BoltGuard-MCP v1.0.0 | Author: Nguyen Quang Huy (Independent Open-Source Developer, Vietnam) | Proposal for Brink Grant Program
+  </footer>
+</body>
+</html>

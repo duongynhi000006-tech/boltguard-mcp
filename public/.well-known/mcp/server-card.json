@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "name": "boltguard-mcp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Offline Bitcoin Tapscript (BIP-342), Miniscript (BIP-379), Lightning BOLT #2/#3/#11, and TRUC v3 (BIP-431) Package-Pinning Security Verifier",
+  "homepage": "https://boltguard-mcp.pages.dev",
+  "repository": "https://github.com/duongynhi000006-tech/boltguard-mcp",
+  "endpoints": {
+    "mcp": "/mcp",
+    "health": "/health",
+    "proposal_pdf": "/BoltGuard_MCP_Brink_40k_Proposal.pdf"
+  },
+  "protocol_version": "2024-11-05",
+  "transport": "streamable-http-jsonrpc",
+  "stateless": true,
+  "telemetry": false,
+  "rules_total": 34,
+  "tools": [
+    "boltguard_audit_protocol_code",
+    "boltguard_verify_tapscript_miniscript",
+    "boltguard_verify_lightning_truc",
+    "boltguard_decode_bolt11",
+    "boltguard_list_rules"
+  ]
+}

@@ -1,0 +1,116 @@
+%PDF-1.4
+%BoltGuard-MCP-Pure-ASCII
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 6876 >>
+stream
+0.05 0.07 0.11 rg
+0 696 612 96 re f
+0.97 0.58 0.10 rg
+0 692 612 4 re f
+1 1 1 rg
+BT /F2 17 Tf 44 754 Td (BoltGuard-MCP v1.0.0) Tj ET
+0.98 0.78 0.42 rg
+BT /F2 9.4 Tf 44 737 Td (Offline Bitcoin Tapscript \(BIP-342\), Miniscript \(BIP-379\), Lightning BOLT #2/#3/#11 & TRUC v3 Verifier) Tj ET
+0.90 0.92 0.96 rg
+BT /F1 8.2 Tf 44 720 Td (Proposal for Brink Grant Program  |  $40,000 USD / 6 Months \($20,000 USD 3-Month Pilot Option\)  |  0% Equity) Tj ET
+BT /F1 8.0 Tf 44 707 Td (Applicant: Nguyen Quang Huy \(Vietnam, Independent\)  |  MIT License  |  github.com/duongynhi000006-tech/boltguard-mcp) Tj ET
+0.99 0.96 0.91 rg
+44 658 524 24 re f
+0.91 0.62 0.22 RG 0.6 w
+44 658 524 24 re S
+0.22 0.12 0.02 rg
+BT /F2 8.0 Tf 53 667 Td (Live Prototype: https://boltguard-mcp.pages.dev \(/health, /mcp\)  |  34 Rules \(MS-01..10, LN-01..10, BLT-01..14\)  |  0 Deps) Tj ET
+0.64 0.34 0.04 rg
+BT /F2 10.2 Tf 44 638 Td (1. Problem Statement & Alignment with Brink's Bitcoin & Layer 2 Security Mission) Tj ET
+0.90 0.78 0.62 RG 0.6 w
+44 634 m 568 634 l S
+0.12 0.15 0.20 rg
+BT /F1 8.5 Tf 44 622 Td (Bitcoin's base-layer script expressiveness \(BIP-341/342 Tapscript and BIP-379 Miniscript\) and) Tj ET
+BT /F1 8.5 Tf 44 611 Td (Lightning Layer 2 commitment protocols \(BOLT #2/#3/#11, BIP-431 TRUC v3 package relay, and Bitcoin) Tj ET
+BT /F1 8.5 Tf 44 600 Td (Core v29 ephemeral dust P2A\) rely on strict consensus and mempool-policy invariants. General-purpose) Tj ET
+BT /F1 8.5 Tf 44 589 Td (static linters miss OP_SUCCESSx bypasses, CLTV/CSV timelock-unit mixing, trimmed dust HTLC siphoning,) Tj ET
+BT /F1 8.5 Tf 44 578 Td (Rule-3 mempool pinning, and TRUC v3 1P1C topology violations.) Tj ET
+BT /F1 8.5 Tf 44 564.2 Td (BoltGuard-MCP provides an MIT-licensed, zero-dependency, offline-first security verifier, GitHub) Tj ET
+BT /F1 8.5 Tf 44 553.2 Td (Actions OASIS SARIF 2.1.0 CI engine, and stateless MCP server focused directly on Bitcoin Core and) Tj ET
+BT /F1 8.5 Tf 44 542.2 Td (Lightning L2 stability.) Tj ET
+0.64 0.34 0.04 rg
+BT /F2 10.2 Tf 44 523.4000000000001 Td (2. Working v1.0.0 Architecture \(Already Built & Reproducible Offline\)) Tj ET
+0.90 0.78 0.62 RG 0.6 w
+44 519.4000000000001 m 568 519.4000000000001 l S
+0.12 0.15 0.20 rg
+BT /F1 8.5 Tf 44 507.4000000000001 Td (BoltGuard-MCP ships dual-runtime bit-exact verification \(pure Web-Standard ESM Cloudflare Pages) Tj ET
+BT /F1 8.5 Tf 44 496.4000000000001 Td (Workers + pure Python 3.10+ stdlib mirror, 0 runtime dependencies, 0 telemetry\) validated across 34) Tj ET
+BT /F1 8.5 Tf 44 485.4000000000001 Td (rules on explicitly labeled synthetic calibration fixtures \(not live Bitcoin mainnet broadcasts\):) Tj ET
+BT /F1 8.3 Tf 50 471.6000000000001 Td (- Tapscript & Miniscript Engine \(MS-01..10\): Real FIPS 180-4 SHA-256 and BIP-340/341) Tj ET
+BT /F1 8.3 Tf 50 461.00000000000006 Td (  TapLeaf/TapBranch/TapTweak tagged hashes; catches unbalanced OP_IF, disabled OP_CHECKMULTISIG,) Tj ET
+BT /F1 8.3 Tf 50 450.40000000000003 Td (  OP_SUCCESSx, timelock mixing, >520B pushes, missing OP_DROP, BIP-342 sigops budget overflow,) Tj ET
+BT /F1 8.3 Tf 50 439.8 Td (  missing OP_SIZE HTLC guard, and thresh/key defects.) Tj ET
+BT /F1 8.3 Tf 50 427.59999999999997 Td (- Lightning & TRUC v3 Pinning Engine \(LN-01..10\): Exact integer/BigInt verifier for CLTV expiry) Tj ET
+BT /F1 8.3 Tf 50 416.99999999999994 Td (  inversion, trimmed dust HTLC caps, to_self_delay \(<144 blocks\), BIP-431 TRUC v3 1P1C) Tj ET
+BT /F1 8.3 Tf 50 406.3999999999999 Td (  topology/vsize limits, BIP-125 Rule-3 pinning, anchor reserves, BOLT #2 483-HTLC cap, commitment) Tj ET
+BT /F1 8.3 Tf 50 395.7999999999999 Td (  secret reuse, v29 ephemeral dust \(P2A\), and 1% reserves.) Tj ET
+BT /F1 8.3 Tf 50 383.59999999999985 Td (- BOLT #11 Decoder & Static Protocol CI \(BLT-01..14\): GF\(32\) Bech32 invoice decoder plus 14 polyglot) Tj ET
+BT /F1 8.3 Tf 50 372.99999999999983 Td (  comment-stripped \(//, /* */, #, 0 FP\) rules exporting OASIS SARIF 2.1.0 and 0x00/0x01 Merkle) Tj ET
+BT /F1 8.3 Tf 50 362.3999999999998 Td (  custody receipts.) Tj ET
+0.64 0.34 0.04 rg
+BT /F2 10.2 Tf 44 345.19999999999976 Td (3. 6-Month Milestone Roadmap & Budget \($40,000 USD | $20,000 3-Month Pilot Option\)) Tj ET
+0.90 0.78 0.62 RG 0.6 w
+44 341.19999999999976 m 568 341.19999999999976 l S
+0.12 0.15 0.20 rg
+BT /F1 8.5 Tf 44 329.19999999999976 Td (Requested funding: $40,000 USD over 6 months \(modular $20,000 / 3-month Phase-1 pilot option; 100% MIT) Tj ET
+BT /F1 8.5 Tf 44 318.19999999999976 Td (open source, public monthly progress updates, $0 upfront\):) Tj ET
+BT /F1 8.3 Tf 50 304.39999999999975 Td (- M1 \(Months 1-2, $13,000\): Full zero-dependency BIP-342 Tapscript & BIP-379 Miniscript) Tj ET
+BT /F1 8.3 Tf 50 293.7999999999997 Td (  AST/descriptor verifier \(MS-11..18\), Taproot control-block Merkle proof checker, and reusable) Tj ET
+BT /F1 8.3 Tf 50 283.1999999999997 Td (  GitHub Actions OASIS SARIF 2.1.0 workflow.) Tj ET
+BT /F1 8.3 Tf 50 270.99999999999966 Td (- M2 \(Months 3-4, $14,000\): Deterministic Bitcoin Core v28/v29 TRUC v3 \(BIP-431\) & Ephemeral Dust) Tj ET
+BT /F1 8.3 Tf 50 260.39999999999964 Td (  \(P2A\) regtest package-pinning replay harness plus empirical security audit of 30 public) Tj ET
+BT /F1 8.3 Tf 50 249.79999999999964 Td (  Bitcoin/Lightning repos with benchmark & PRs.) Tj ET
+BT /F1 8.3 Tf 50 237.59999999999965 Td (- M3 \(Months 5-6, $13,000\): BOLT #12 Offer and blinded-path static checks, bolt-proof.json) Tj ET
+BT /F1 8.3 Tf 50 226.99999999999966 Td (  deterministic CI custody receipt specification, zero-telemetry npm/PyPI CLI releases, and public) Tj ET
+BT /F1 8.3 Tf 50 216.39999999999966 Td (  developer security documentation.) Tj ET
+0.64 0.34 0.04 rg
+BT /F2 10.2 Tf 44 199.19999999999968 Td (4. Quantitative Acceptance Criteria & Sustainability \($0/mo Ops\)) Tj ET
+0.90 0.78 0.62 RG 0.6 w
+44 195.19999999999968 m 568 195.19999999999968 l S
+0.12 0.15 0.20 rg
+BT /F1 8.3 Tf 50 183.19999999999968 Td (- Accuracy & Cross-Engine Rigor: >= 95% recall and < 2% false-positive rate across 30 public) Tj ET
+BT /F1 8.3 Tf 50 172.59999999999968 Td (  Bitcoin/Lightning repos; 0-bit drift between JS and Python across BIP-341/342, BOLT #2/#3/#11, and) Tj ET
+BT /F1 8.3 Tf 50 161.9999999999997 Td (  BIP-431 TRUC v3 test vectors.) Tj ET
+BT /F1 8.3 Tf 50 149.7999999999997 Td (- Zero-Cost Maintenance: Zero runtime dependencies and stateless Cloudflare Pages hosting keep) Tj ET
+BT /F1 8.3 Tf 50 139.1999999999997 Td (  ongoing ops at $0/mo, sustained via automated CI checks against Bitcoin Core / LDK / LND / CLN) Tj ET
+BT /F1 8.3 Tf 50 128.5999999999997 Td (  releases and 12+ months of maintainer updates.) Tj ET
+0.88 0.78 0.64 RG 0.6 w
+44 48 m 568 48 l S
+0.35 0.40 0.48 rg
+BT /F1 7.8 Tf 44 34 Td (BoltGuard-MCP v1.0.0  |  Nguyen Quang Huy \(duongynhi000005@gmail.com\)  |  https://boltguard-mcp.pages.dev  |  Page 1 of 1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000035 00000 n 
+0000000084 00000 n 
+0000000141 00000 n 
+0000000277 00000 n 
+0000000374 00000 n 
+0000000476 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+7403
+%%EOF

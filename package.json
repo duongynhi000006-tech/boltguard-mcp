@@ -1,0 +1,35 @@
+{
+  "name": "boltguard-mcp",
+  "version": "1.0.0",
+  "description": "Offline Bitcoin Tapscript (BIP-342), Miniscript (BIP-379), Lightning BOLT #2/#3/#11, and TRUC v3 (BIP-431) Package-Pinning Security Verifier & Stateless MCP Server",
+  "license": "MIT",
+  "type": "module",
+  "author": "Nguyen Quang Huy",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "boltguard-mcp": "./bin/boltguard_cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/test_boltguard_suite.mjs",
+    "verify": "node bin/boltguard_cli.mjs --verify-stage",
+    "self-test": "node bin/boltguard_cli.mjs --self-test",
+    "build:pdf": "node tools/build_proposal_pdf.mjs"
+  },
+  "keywords": [
+    "bitcoin",
+    "lightning",
+    "tapscript",
+    "miniscript",
+    "bip-341",
+    "bip-342",
+    "bip-379",
+    "bip-431",
+    "truc",
+    "bolt11",
+    "sarif",
+    "mcp",
+    "security"
+  ]
+}

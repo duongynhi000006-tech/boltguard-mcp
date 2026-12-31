@@ -1,0 +1,128 @@
+{
+  "synthetic_calibration_fixture": true,
+  "provenance_note": "Deterministic offline Lightning BOLT #2/#3 and BIP-431 TRUC v3 package calibration bundles -- not live Lightning mainnet channels.",
+  "compliant": {
+    "channel_id": "synth_ln_truc_v3_channel_01",
+    "synthetic_calibration_fixture": true,
+    "tx_version": 3,
+    "channel_capacity_sat": 10000000,
+    "dust_limit_sat": 546,
+    "max_dust_htlc_exposure_sat": 50000,
+    "channel_reserve_sat": 100000,
+    "to_self_delay": 288,
+    "max_accepted_htlcs": 120,
+    "min_cltv_expiry_delta": 40,
+    "anchor_outputs": true,
+    "anchor_outputs_csv1": true,
+    "unconfirmed_third_party_spendable": false,
+    "anchor_reserve_sat": 50000,
+    "package_feerate_sat_vb": 12.5,
+    "htlcs": [
+      {
+        "id": "htlc_01",
+        "amount_sat": 150000,
+        "incoming_cltv_expiry": 880200,
+        "outgoing_cltv_expiry": 880120
+      },
+      {
+        "id": "htlc_02",
+        "amount_sat": 400,
+        "incoming_cltv_expiry": 880260,
+        "outgoing_cltv_expiry": 880180
+      }
+    ],
+    "truc_package": {
+      "ancestor_count": 2,
+      "descendant_count": 2,
+      "parent_vsize": 1450,
+      "child_vsize": 240,
+      "ephemeral_anchor_count": 1,
+      "ephemeral_anchor_swept": true
+    },
+    "commitment_history": [
+      {
+        "commitment_number": 1,
+        "per_commitment_point": "021111111111111111111111111111111111111111111111111111111111111111"
+      },
+      {
+        "commitment_number": 2,
+        "per_commitment_point": "022222222222222222222222222222222222222222222222222222222222222222"
+      }
+    ],
+    "expected_merkle_root": "acee0b6ead7e82947537d6704737a159c612bffb70672704c23a0198f8621020"
+  },
+  "broken_truc": {
+    "channel_id": "synth_ln_truc_v3_broken_01",
+    "synthetic_calibration_fixture": true,
+    "tx_version": 3,
+    "channel_capacity_sat": 1000000,
+    "dust_limit_sat": 546,
+    "max_dust_htlc_exposure_sat": 1000,
+    "channel_reserve_sat": 500,
+    "to_self_delay": 36,
+    "max_accepted_htlcs": 512,
+    "min_cltv_expiry_delta": 40,
+    "anchor_outputs": true,
+    "anchor_outputs_csv1": false,
+    "unconfirmed_third_party_spendable": true,
+    "anchor_reserve_sat": 1000,
+    "package_feerate_sat_vb": 0.5,
+    "htlcs": [
+      { "id": "htlc_bad_1", "amount_sat": 500, "incoming_cltv_expiry": 880100, "outgoing_cltv_expiry": 880100 },
+      { "id": "htlc_bad_2", "amount_sat": 500, "incoming_cltv_expiry": 880120, "outgoing_cltv_expiry": 880110 },
+      { "id": "htlc_bad_3", "amount_sat": 500, "incoming_cltv_expiry": 880140, "outgoing_cltv_expiry": 880130 }
+    ],
+    "truc_package": {
+      "ancestor_count": 3,
+      "descendant_count": 4,
+      "parent_vsize": 12000,
+      "child_vsize": 1500,
+      "ephemeral_anchor_count": 2,
+      "ephemeral_anchor_swept": false
+    },
+    "commitment_history": [
+      {
+        "commitment_number": 7,
+        "per_commitment_point": "023333333333333333333333333333333333333333333333333333333333333333"
+      },
+      {
+        "commitment_number": 7,
+        "per_commitment_point": "023333333333333333333333333333333333333333333333333333333333333333"
+      }
+    ]
+  },
+  "broken_rule3_pinning": {
+    "channel_id": "synth_ln_v2_rule3_pin_01",
+    "synthetic_calibration_fixture": true,
+    "tx_version": 2,
+    "channel_capacity_sat": 10000000,
+    "dust_limit_sat": 546,
+    "max_dust_htlc_exposure_sat": 50000,
+    "channel_reserve_sat": 100000,
+    "to_self_delay": 288,
+    "max_accepted_htlcs": 120,
+    "min_cltv_expiry_delta": 40,
+    "anchor_outputs": true,
+    "anchor_outputs_csv1": false,
+    "unconfirmed_third_party_spendable": true,
+    "anchor_reserve_sat": 50000,
+    "package_feerate_sat_vb": 12.5,
+    "htlcs": [
+      { "id": "htlc_01", "amount_sat": 150000, "incoming_cltv_expiry": 880200, "outgoing_cltv_expiry": 880120 }
+    ],
+    "truc_package": {
+      "ancestor_count": 2,
+      "descendant_count": 2,
+      "parent_vsize": 1450,
+      "child_vsize": 240,
+      "ephemeral_anchor_count": 0,
+      "ephemeral_anchor_swept": true
+    },
+    "commitment_history": [
+      {
+        "commitment_number": 1,
+        "per_commitment_point": "021111111111111111111111111111111111111111111111111111111111111111"
+      }
+    ]
+  }
+}

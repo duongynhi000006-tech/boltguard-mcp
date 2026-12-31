@@ -1,0 +1,61 @@
+{
+  "synthetic_calibration_fixture": true,
+  "provenance_note": "Deterministic offline BIP-341/342 Tapscript and BIP-379 Miniscript calibration bundles for unit verification -- not live Bitcoin mainnet broadcasts.",
+  "compliant": {
+    "bundle_id": "synth_tapscript_truc_vault_v1",
+    "synthetic_calibration_fixture": true,
+    "internal_pubkey_hex": "d6889cb081036e0faefa3a35157ad71086b123b2b144b649798b494c300a961d",
+    "script_context": "tapscript",
+    "tap_leaves": [
+      {
+        "label": "keypath_coop_leaf",
+        "leaf_version": 192,
+        "script_hex": "2079be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798ac",
+        "witness_serialized_bytes": 120,
+        "witness_stack_items": 4
+      },
+      {
+        "label": "htlc_csv144_leaf",
+        "leaf_version": 192,
+        "script_hex": "82012088a820aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa88029000b27520c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5ac",
+        "witness_serialized_bytes": 210,
+        "witness_stack_items": 6
+      }
+    ],
+    "cltv_timelocks": [880000, 880144],
+    "csv_timelocks": [144, 288],
+    "miniscript_policy": "thresh(2,pk(A),pk(B))",
+    "policy_subexpressions": 2,
+    "policy_pubkeys": [
+      "79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+      "c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5"
+    ],
+    "expected_merkle_root": "95152156519bc08940a53a5b78a83a514e2f399870d447798160b0ec23434307"
+  },
+  "broken": {
+    "bundle_id": "synth_tapscript_broken_all10_v1",
+    "synthetic_calibration_fixture": true,
+    "internal_pubkey_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "script_context": "tapscript",
+    "tap_leaves": [
+      {
+        "label": "broken_leaf_0",
+        "leaf_version": 192,
+        "script_hex": "6350ae029000b1a8",
+        "max_witness_element_bytes": 600,
+        "witness_stack_items": 1200,
+        "tapscript_sigops": 12,
+        "witness_serialized_bytes": 100,
+        "declared_script_bytes": 10500
+      }
+    ],
+    "cltv_timelocks": [880000, 1790000000],
+    "csv_timelocks": [144, 4194310],
+    "miniscript_policy": "thresh(0,pk(A),pk(A))",
+    "policy_subexpressions": 2,
+    "policy_pubkeys": [
+      "79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+      "79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798"
+    ]
+  }
+}

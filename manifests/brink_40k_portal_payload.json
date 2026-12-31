@@ -1,0 +1,97 @@
+{
+  "grant_program": "Brink Grant Program",
+  "organization": "Brink (Bitcoin Protocol Development)",
+  "program_url": "https://brink.dev/programs",
+  "portal_url": "https://docs.google.com/forms/d/e/1FAIpQLSenuE_EXfLSM6uzMr89I_7HZkSG8_GndMjlsq5vIAvh2FpF4w/viewform",
+  "submit_endpoint": "https://docs.google.com/forms/d/e/1FAIpQLSenuE_EXfLSM6uzMr89I_7HZkSG8_GndMjlsq5vIAvh2FpF4w/formResponse",
+  "portal_type": "single_page_google_form_zero_captcha",
+  "verified_live_constraints": {
+    "http_status": 200,
+    "captcha_detected": false,
+    "iframes_count": 0,
+    "login_required": false,
+    "ai_ban_detected": false,
+    "solo_worldwide_eligible": true
+  },
+  "project_name": "BoltGuard-MCP v1.0.0",
+  "applicant_legal_name": "Nguyen Quang Huy",
+  "applicant_email": "duongynhi000005@gmail.com",
+  "license": "MIT",
+  "requested_amount_usd": 40000,
+  "pilot_option_usd": 20000,
+  "duration_months": 6,
+  "pilot_duration_months": 3,
+  "upfront_cost_usd": 0,
+  "milestone_budget_sum_usd": 40000,
+  "milestones": [
+    {
+      "id": "M1",
+      "months": "Months 1-2",
+      "amount_usd": 13000,
+      "deliverables": "Full zero-dependency BIP-342 Tapscript & BIP-379 Miniscript AST compiler/verifier (MS-11..18), Taproot control-block validation, and reusable GitHub Actions OASIS SARIF 2.1.0 CI workflow."
+    },
+    {
+      "id": "M2",
+      "months": "Months 3-4",
+      "amount_usd": 14000,
+      "deliverables": "Bitcoin Core v28/v29 TRUC v3 (BIP-431) & Ephemeral Dust (P2A) regtest package-pinning replay harness plus empirical security audit across 30 open-source Bitcoin/Lightning repositories with public benchmark report and upstream PRs."
+    },
+    {
+      "id": "M3",
+      "months": "Months 5-6",
+      "amount_usd": 13000,
+      "deliverables": "BOLT #12 Offer / blinded-path static verifier extension, deterministic bolt-proof.json CI custody receipt specification, zero-telemetry npm/PyPI CLI releases, and public monthly progress reports."
+    }
+  ],
+  "fields": [
+    {
+      "entry": "entry.563336404",
+      "label": "Email Address",
+      "required": true,
+      "type": "short_text",
+      "value": "duongynhi000005@gmail.com"
+    },
+    {
+      "entry": "entry.639913558",
+      "label": "Name",
+      "required": true,
+      "type": "short_text",
+      "value": "Nguyen Quang Huy"
+    },
+    {
+      "entry": "entry.594741378",
+      "label": "Please provide links to your professional profiles or portfolios (e.g., GitHub, personal website, LinkedIn, Twitter).",
+      "required": true,
+      "type": "paragraph",
+      "value": "GitHub Working Prototype (BoltGuard-MCP v1.0.0, MIT): https://github.com/duongynhi000006-tech/boltguard-mcp\nLive Stateless MCP Server & Docs: https://boltguard-mcp.pages.dev\n1-Page Technical Proposal PDF: https://boltguard-mcp.pages.dev/BoltGuard_MCP_Brink_40k_Proposal.pdf\nGitHub Profile: https://github.com/duongynhi000006-tech"
+    },
+    {
+      "entry": "entry.1929693511",
+      "label": "Describe some contributions you've made to open source projects, or any other projects you're particularly proud of.",
+      "required": true,
+      "type": "paragraph",
+      "value": "I build zero-dependency, offline-first cryptographic verification suites, static protocol analyzers, and deterministic CI security tools under permissive open-source licenses (MIT). For Bitcoin and Layer 2 security, I designed and implemented BoltGuard-MCP v1.0.0 (https://github.com/duongynhi000006-tech/boltguard-mcp), a dual-runtime bit-exact verifier (pure Web-Standard ESM JavaScript + pure Python 3.10+ stdlib mirror, 0 third-party runtime dependencies, 0 telemetry) that checks 34 protocol security invariants across BIP-341/342 Tapscript tagged hashes (TapLeaf/TapBranch/TapTweak), BIP-379 Miniscript timelock and threshold safety (MS-01..10), Lightning BOLT #2/#3 commitment HTLC dust/CLTV/483-cap and BIP-431 TRUC v3 1P1C package-pinning rules (LN-01..10), a GF(32) Bech32 BOLT #11 invoice decoder, and 14 polyglot comment-stripped static CI rules (BLT-01..14) exporting OASIS SARIF 2.1.0. All built-in fixtures are explicitly labeled synthetic calibration fixtures with bit-exact cross-runtime parity verified in airgapped read-only sandboxes."
+    },
+    {
+      "entry": "entry.2064071907",
+      "label": "Which specific project(s) or areas do you intend to work on? Please include the deliverables and timeline for the projects.",
+      "required": true,
+      "type": "paragraph",
+      "value": "Project: BoltGuard-MCP -- Open-Source Bitcoin Script/Tapscript (BIP-342), Miniscript (BIP-379), Lightning BOLT #2/#3/#11, and TRUC v3 (BIP-431) Package-Pinning Security Verifier.\n\nScope & Funding Request: $40,000 USD over 6 months across 3 transparent, publicly verifiable milestones (with an optional modular $20,000 USD / 3-month Phase-1 pilot track if Brink prefers an initial shorter evaluation tranche; 100% MIT open source, $0/mo ongoing operational cost).\n\nDeliverables & Timeline:\n- M1 (Months 1-2, $13,000): Expand the zero-dependency BIP-342 Tapscript & BIP-379 Miniscript analyzer into a full AST/descriptor verifier (adding MS-11..18 covering control-block Merkle proofs, sighash/annex safety, and non-malleable satisfaction bounds), plus a reusable GitHub Actions OASIS SARIF 2.1.0 workflow for Bitcoin & L2 repos.\n- M2 (Months 3-4, $14,000): Build a deterministic Bitcoin Core v28/v29 TRUC v3 (BIP-431) and Ephemeral Dust (P2A) regtest package-pinning replay harness covering LDK/LND/Core Lightning commitment topologies, and run an open empirical audit of 30 public Bitcoin/Lightning open-source repos with public benchmarks and upstream PRs.\n- M3 (Months 5-6, $13,000): Add BOLT #12 Offer and blinded-path static checks, finalize the bolt-proof.json deterministic CI custody receipt specification, publish zero-telemetry npm/PyPI CLI releases, and deliver monthly public progress reports to the Bitcoin developer community.\n\nAcceptance Criteria: >= 95% recall and < 2% false-positive rate across the 30-repo open benchmark, 0-bit drift between JS and Python engines on all BIP-341/342, BOLT #2/#3/#11, and BIP-431 test vectors, and 100% MIT public code."
+    },
+    {
+      "entry": "entry.910468519",
+      "label": "Is there any additional information you'd like to share that would support your application?",
+      "required": false,
+      "type": "paragraph",
+      "value": "Working v1.0.0 prototype, source code, full test suites (Node + Python stdlib cross-engine parity), stateless MCP server (https://boltguard-mcp.pages.dev/health and /mcp), and 1-page technical proposal PDF (https://boltguard-mcp.pages.dev/BoltGuard_MCP_Brink_40k_Proposal.pdf) are already live and reproducible offline with zero external runtime dependencies. Provenance note: all v1.0.0 bundled fixtures are deterministic synthetic calibration fixtures (not live Bitcoin mainnet transactions) prior to M2 regtest validation. Based in Vietnam, working independently with full public accountability and monthly milestone updates."
+    },
+    {
+      "entry": "entry.1240944674",
+      "label": "What is Satoshi's last name?",
+      "required": true,
+      "type": "short_text",
+      "value": "Nakamoto"
+    }
+  ]
+}
